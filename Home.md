@@ -22,7 +22,7 @@ This code will return the flag of Madeira, Portugal. The category is PT (for Por
 This code will return the Progress Flag of the LGBT community. The YY category is a special non-national category of flags, specifically pride flags. PRO is an abbreviation of "progress."
 
 ### Example 3: %mq+%
-This code will return the current official flag of Martinique. The category is MQ (for Martinique-related flags), and the flag code is a plus (+). All the + codes are alternative versions of flags existing in the UNICODE set. The UNICODE version of the Martinican flag is deprecated by the local people and is considered outdated, therefore subflags provides the current official flag as an alternative. The same applies to other nations that have outdated flag emojis on certain platforms, such as Syria.
+This code will return the current official flag of Martinique. The category is MQ (for Martinique-related flags), and the flag code is a plus (+). **All the + codes are alternative versions of flags existing in the UNICODE set.** The UNICODE version of the Martinican flag is deprecated by the local people and is considered outdated, therefore subflags provides the current official flag as an alternative. The same applies to other nations that have outdated flag emojis on certain platforms, such as Syria. Two plusses (++) represent another alternative version of a flag.
 
 You can find all of the flag codes in this GitHub repository, in the folder "Flags."
 
