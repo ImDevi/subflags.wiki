@@ -7,7 +7,9 @@ Any category for the subdivisions of any country corresponds to that country's t
 ### Examples:
 - gg = subdivisions of Guernsey
 - ru = subdivisions of Russia
-- jp = subdivisions of Japan 
+- jp = subdivisions of Japan
+
+*****su**** is used as the category for flags of subdivisions of the former Soviet Union, despite its disestablishment. The flag code for the Soviet Union itself is ****%hhsu%****.
 
 Other categories 📜
 ----------------------------------------------------------
