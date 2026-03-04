@@ -24,7 +24,9 @@ This code will return the Progress Flag of the LGBT community. The YY category i
 ### Example 3: %mq+%
 This code will return the current official flag of Martinique. The category is MQ (for Martinique-related flags), and the flag code is a plus (+). **All the + codes are alternative versions of flags that already exist in some form in the UNICODE set.**
 
-You can find all of the flag codes in this GitHub repository, in the folder "Flags."
+List of flag categories 🏴
+-------------------------------------
+You can find all of the flag categories in [[Flag categories]].
 
 FAQ ❓
 -----------------------------------
