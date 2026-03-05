@@ -25,4 +25,4 @@ The following is a list of all other flag categories:
 - uo = flags of unrecognized states, certain governments-in-exile or independence movements
 - yy = flags related to the 2SLGBTQIA+ community
 
-***hh**, **rr** and **qq** are candidates for deletion and will likely be merged soon.
+***hh**, **ii**, **rr** and **qq** are candidates for deletion and will likely be merged soon.
