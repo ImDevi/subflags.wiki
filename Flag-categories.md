@@ -16,13 +16,9 @@ Other categories 📜
 The following is a list of all other flag categories:
 - cc = flags of unrecognized micronations
 - hh = flags of historical political entities
-- ii = flags of ideologies
 - nn = international maritime signal flags
 - oo = flags of organizations
 - pp = flags of peoples, ethnic groups and ethnic territories
 - qq = unrelated flags, incl. Petoria, Esperanto, the Earth Flag etc.
-- rr = flags of religions and religious movements
-- uo = flags of unrecognized states, certain governments-in-exile or independence movements
+- uo = flags of unrecognized states, governments-in-exile or independence movements
 - yy = flags related to the 2SLGBTQIA+ community
-
-***hh**, **ii**, **rr** and **qq** are candidates for deletion and will likely be merged soon.
