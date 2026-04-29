@@ -22,4 +22,4 @@ The following is a list of all other flag categories:
 - qq = unrelated flags, incl. Petoria, Esperanto, the Earth Flag etc.
 - uo = flags of unrecognized states, governments-in-exile or independence movements
 - yy = flags related to the 2SLGBTQIA+ community
-- ii = flags of islands that do not fall into *pp*
+- ii = flags of places that do not fall into *pp*
