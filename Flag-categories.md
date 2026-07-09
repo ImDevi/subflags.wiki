@@ -17,6 +17,7 @@ The following is a list of all other flag categories:
 - cc = flags of unrecognized micronations
 - hh = flags of historical political entities
 - nn = international maritime signal flags
+- rr = racing flags
 - oo = flags of organizations
 - pp = flags of peoples, ethnic groups and ethnic territories
 - qq = unrelated flags, incl. Petoria, Esperanto, the Earth Flag etc.
