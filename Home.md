@@ -4,7 +4,7 @@ subflags wiki 🚩
 
 How to install subflags? 📦
 -----------------------------------
-To install subflags functionality, add the following line at the very beginning or very end of your HTML source code:
+To install subflags, add the following line at the very beginning or very end of your HTML source code:
 
 - `<script src="https://imdevi.github.io/subflags/subflags.js"></script>`
 
