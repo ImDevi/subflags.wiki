@@ -20,7 +20,7 @@ The following is a list of all other flag categories:
 - rr = racing flags
 - oo = flags of organizations
 - pp = flags of peoples, ethnic groups and ethnic territories
-- qq = unrelated flags, incl. Petoria, Esperanto, the Earth Flag etc.
+- qq = miscellaneous flags, incl. Petoria, Esperanto, the Earth Flag etc.
 - uo = flags of unrecognized states, governments-in-exile or independence movements
 - yy = flags related to the 2SLGBTQIA+ community
 - ii = flags of places that do not fall into *pp*
